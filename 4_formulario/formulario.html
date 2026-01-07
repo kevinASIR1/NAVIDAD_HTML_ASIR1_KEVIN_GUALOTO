@@ -1,0 +1,50 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>NAVIDAD_HTML_ASIR_KEVIN_GUALOTO</title> 
+<meta charset="UTF-8"> 
+</head> 
+<body> 
+    <form action="registrardatos.php" method="post"> 
+    <fieldset> 
+    <legend>Datos personales</legend>
+    <form action="registrardatos.php" method="post"> 
+
+    Nombre:<br> 
+    <input type="text" name="nombre" size="15" maxlength="50" oninput="this.value = this.value.replace(/[^a-zA-Z]/g,'');"><br>
+    
+
+    Edad:<br>
+    <input type="text" size="15" maxlength="1" oninput="this.value = this.value.replace(/[^0-9]/g,'');"><br>
+
+    Email: <br>
+    <input type="text" name="mail" size="15" maxlength="50"><br> 
+
+
+
+    Curso:<br> 
+    <select name="CUrso"> 
+    <option value="1">HTML básico</option> 
+    <option value="2">IPE básico</option> 
+    <option value="3">ISO básico</option> 
+    </select>  <br><br>
+
+
+    Comentarios:<br> 
+    <textarea name="Comentaios" rows="7" cols="80"></textarea>  
+    <br> 
+
+
+    <input type="submit" value="Enviar"> 
+
+    </fieldset> 
+
+    <p>
+                <a href="../index.html">
+        <b>Volver al índice</b></a>
+            </p>
+
+    </form> 
+</body> 
+</html> 
+
